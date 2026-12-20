@@ -3,17 +3,26 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MeiCrawl API</title>
+    <title>MeiCrawl — Built by AI, for AI</title>
+    <meta name="description" content="MeiCrawl: tiny self-hostable crawler API for AI agents. Built by AI, for AI. Fetch, JS-render (Lightpanda/Obscura), markdown, map, and BYOK AI extraction.">
     <style>
       body { max-width: 42rem; margin: 10vh auto; padding: 0 1.25rem; color: #20242a; font: 16px/1.6 system-ui, sans-serif; }
       code { padding: .15rem .35rem; background: #f1f3f5; border-radius: .25rem; }
       a { color: #075ec8; }
+      li { margin: .35rem 0; }
     </style>
   </head>
   <body>
-    <h1>MeiCrawl API</h1>
-    <p>The crawl service is running.</p>
-    <p>Health check: <a href="/api/health"><code>/api/health</code></a></p>
-    <p>Send a JSON <code>POST</code> request to <code>/api/crawl</code> with a list of URLs.</p>
+    <h1>MeiCrawl</h1>
+    <p><strong>Built by AI, for AI.</strong> A tiny, self-hostable crawler API for AI agents — no credits, no lock-in.</p>
+    <ul>
+      <li><code>POST /api/scrape</code> — one page to markdown / text / links</li>
+      <li><code>POST /api/crawl</code> — batch fetch up to 20 URLs</li>
+      <li><code>POST /api/map</code> — discover a site's URLs (sitemap + homepage)</li>
+      <li><code>POST /api/extract</code> — schema extraction with your own Kilo key (BYOK)</li>
+      <li><code>GET /api/health</code> — <a href="/api/health">status + configured providers</a></li>
+    </ul>
+    <p>Modes: <code>fetch</code> (default), <code>lightpanda</code>, <code>obscura</code>, <code>js</code>, <code>auto</code>.
+    Source: <a href="https://github.com/agentmsmei/MeiCrawl">github.com/agentmsmei/MeiCrawl</a></p>
   </body>
 </html>

@@ -1,7 +1,8 @@
 {
   "functions": {
-    "api/crawl.js": {
-      "maxDuration": 60
-    }
+    "api/crawl.js": { "maxDuration": 60 },
+    "api/scrape.js": { "maxDuration": 60 },
+    "api/map.js": { "maxDuration": 60 },
+    "api/extract.js": { "maxDuration": 120 }
   }
 }

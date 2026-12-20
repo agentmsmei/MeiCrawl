@@ -1,1 +1,11 @@
-{"description":"Tiny, self-hostable crawler API for AI apps. Zero dependencies, deploy on Vercel.","engines":{"node":">=20"},"name":"meicrawl","private":true,"scripts":{"start":"node -e \"require('./api/health')({method:'GET',headers:{}},{writeHead:console.log,end:console.log})\""},"version":"0.1.0"}
+{
+  "name": "meicrawl",
+  "version": "0.2.0",
+  "description": "Built by AI, for AI — tiny self-hostable crawler API for AI agents. Fetch, JS-render (Lightpanda/Obscura), markdown, map, BYOK AI extraction. Zero dependencies.",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
