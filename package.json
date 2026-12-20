@@ -1,0 +1,1 @@
+{"description":"Tiny, self-hostable crawler API for AI apps. Zero dependencies, deploy on Vercel.","engines":{"node":">=20"},"name":"meicrawl","private":true,"scripts":{"start":"node -e \"require('./api/health')({method:'GET',headers:{}},{writeHead:console.log,end:console.log})\""},"version":"0.1.0"}
